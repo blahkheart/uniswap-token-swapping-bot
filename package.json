@@ -10,6 +10,7 @@
     "tsx": "4.19.3"
   },
   "scripts": {
-    "start": "tsx index.js"
+    "start": "tsx index.js",
+    "eth-to-usdc": "tsx eth-to-usdc.ts"
   }
 }
